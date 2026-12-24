@@ -1,0 +1,32 @@
+# Build outputs
+build/
+dist/
+out/
+target/
+bin/
+
+# Java / Gradle
+.gradle/
+*.class
+*.jar
+*.war
+*.ear
+
+# IDE and editor files
+.idea/
+.vscode/
+*.iml
+*.ipr
+*.iws
+.classpath
+.project
+.settings/
+
+# OS metadata
+.DS_Store
+Thumbs.db
+
+# Logs and local configuration
+*.log
+.env
+*.local
