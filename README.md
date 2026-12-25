@@ -1,4 +1,5 @@
 # Felix Client 1.0.0
+# Przeczytaj to
 
 # 🚀 FelixClient FPS Boost
 
@@ -12,6 +13,8 @@
 - 👤 Obsługa logowania na konto Microsoft.
 - 🎮 Wsparcie starszych i nowszych wersji Minecrafta.
 - 🔄 Planowane aktualizacje i nowe funkcje.
+
+## 👉 Aby zainstalować kliknij przycisk ,,Releases'' przy tym opisie
 
 ## 💻 Wymagania
 - System Windows.
