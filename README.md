@@ -27,7 +27,7 @@ FelixClient jest stale rozwijany. W przyszłości planowane są kolejne funkcje,
 ## 🌐 Projekt
 - **Strona internetowa:** https://felixclient.freesrv.com/
 - **GitHub:** https://github.com/zetazenek7-del/FelixClient-FPS-Boost.git
-- **Discord:** Informacje dostępne na stronie projektu.
+- **Discord:** https://discord.gg/gPP8FFTNt6
 
 ## ❤️ Autor
 Projekt rozwijany niezależnie z myślą o społeczności Minecraft.
